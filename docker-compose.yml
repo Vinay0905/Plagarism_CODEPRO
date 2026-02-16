@@ -1,0 +1,44 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: plagiarism-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - shared-storage:/app/temp
+    networks:
+      - plagiarism-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    container_name: plagiarism-ui
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - shared-storage:/app/temp
+    depends_on:
+      - api
+    networks:
+      - plagiarism-network
+    environment:
+      - API_URL=http://api:8000
+    restart: unless-stopped
+
+volumes:
+  shared-storage:
+
+networks:
+  plagiarism-network:
+    driver: bridge

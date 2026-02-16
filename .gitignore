@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Environment
+.env
+.venv
+env.bak
+venv.bak
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Docker
+.docker/
+
+# Project Specific outputs
+*.log
+plagiarism_results_*.csv
+plagiarism_report_*.pdf
+temp_*.png
+temp_*.csv
+job_*_results.csv
+job_*.log
+report_*.pdf
+test_report.pdf
+temp_similarity_dist.png
+
+# Data
+data/submissions/
+!data/.gitkeep
+
+# Brain / Agent related
+.agent/
+.gemini/
+brain/
+knowledge/
+logs/
+plan.md
+task.md
+ implementation_plan.md
+ walkthrough.md
+
+
+data/

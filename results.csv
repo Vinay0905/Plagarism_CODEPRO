@@ -1,0 +1,11 @@
+student1,student2,similarity_score
+student_a,student_b,1.0
+student_c,student_d,1.0
+student_c,student_e,0.5714285714285714
+student_d,student_e,0.5714285714285714
+student_a,student_c,0.5
+student_a,student_d,0.5
+student_b,student_c,0.5
+student_b,student_d,0.5
+student_a,student_e,0.42857142857142855
+student_b,student_e,0.42857142857142855

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+*.csv
+*.pdf
+*.png
+temp_*
+job_*
+data/submissions/
+.pytest_cache/
+.gemini/
+
+# Git
+.git/
+.gitignore
+
+# Documentation (keep in image)
+# README.md

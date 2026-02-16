@@ -1,0 +1,14 @@
+student_id,submission_code,language
+student_a,"def add(a, b):
+    return a + b",python
+student_b,"def add(x, y):
+    # Just add two numbers
+    return x + y",python
+student_c,"def multiply(num1, num2):
+    result = num1 * num2
+    return result",python
+student_d,"def add(m, n):
+    sum_value = m + n
+    return sum_value",python
+student_e,"for i in range(10):
+    print('Hello World')",python
